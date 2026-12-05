@@ -1,0 +1,9 @@
+langgraph>=0.2
+openai>=1.0
+ddgs
+requests
+beautifulsoup4
+rank_bm25>=0.2.2
+numpy
+pytest
+# optional, for --dense: fastembed>=0.4
