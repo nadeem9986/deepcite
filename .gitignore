@@ -1,0 +1,9 @@
+__pycache__/
+.venv/
+out/
+.cache/
+.cache/
+out.json
+__pycache__/
+.venv/
+v/
